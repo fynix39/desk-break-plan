@@ -1,8 +1,8 @@
 # Seven-Day Desk-Break Plan
 
 [![make.fun](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309.svg)](https://make.fun/c/u-kiencx-seven-day-desk-break-plan-ca8b5309)
-[![rank](https://make.fun/badge/fynix39/desk-break-plan/rank.svg)](https://make.fun/c/u-kiencx-seven-day-desk-break-plan-ca8b5309)
-[![reward](https://make.fun/badge/fynix39/desk-break-plan/reward.svg)](https://make.fun/c/u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![rank](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/fynix39/desk-break-plan/rank.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![reward](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/fynix39/desk-break-plan/reward.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
 
 Entry for the [Seven-Day Desk-Break Plan](https://make.fun/c/u-kiencx-seven-day-desk-break-plan-ca8b5309) bounty on [make.fun](https://make.fun).
 
